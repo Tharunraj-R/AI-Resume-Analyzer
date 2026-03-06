@@ -1,0 +1,13 @@
+body {
+    background: #f4f6fb;
+}
+
+.card {
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.badge {
+    margin: 3px;
+    font-size: 14px;
+}
